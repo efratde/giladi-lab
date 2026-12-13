@@ -18,7 +18,8 @@
   "oa_url": "https://doi.org/10.1016/j.gecco.2026.e04215",
   "type": "article",
   "cited_by": 0,
-  "openalex": "W7154489889"
+  "openalex": "W7154489889",
+  "date": "2026-04-15"
  },
  {
   "title": "Multi-level variation in dispersal traits along a precipitation gradient",
@@ -36,7 +37,8 @@
   "oa_url": "https://doi.org/10.1016/j.gecco.2026.e04246",
   "type": "article",
   "cited_by": 0,
-  "openalex": "W7161166051"
+  "openalex": "W7161166051",
+  "date": "2026-05-14"
  },
  {
   "title": "Tree-microbe-soil interactions affecting soil organic carbon fractions in Mediterranean forest soils",
@@ -58,7 +60,8 @@
   "oa_url": "https://bg.copernicus.org/articles/23/6763/2026/bg-23-6763-2026.pdf",
   "type": "article",
   "cited_by": 0,
-  "openalex": "W7214761794"
+  "openalex": "W7214761794",
+  "date": "2026-09-29"
  },
  {
   "title": "Plant fitness is shaped by cascading effects of aridity and drought on floral traits and pollination services",
@@ -77,7 +80,8 @@
   "oa_url": "https://doi.org/10.1016/j.agee.2025.109855",
   "type": "article",
   "cited_by": 2,
-  "openalex": "W4412967791"
+  "openalex": "W4412967791",
+  "date": "2025-07-16"
  },
  {
   "title": "Stress Induces Trait Variability across Multiple Spatial Scales in the Arid Annual Plant Anastatica hierochuntica",
@@ -95,7 +99,8 @@
   "oa_url": "https://www.mdpi.com/2223-7747/13/2/256/pdf?version=1705400956",
   "type": "article",
   "cited_by": 6,
-  "openalex": "W4390933566"
+  "openalex": "W4390933566",
+  "date": "2024-01-16"
  },
  {
   "title": "Bedrock may dictate the distribution of the fire salamander in the southern border of its global range",
@@ -113,7 +118,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 6,
-  "openalex": "W4309973186"
+  "openalex": "W4309973186",
+  "date": "2022-11-25"
  },
  {
   "title": "Limits to the evolution of dispersal kernels under rapid fragmentation",
@@ -131,7 +137,8 @@
   "oa_url": "https://doi.org/10.1098/rsif.2021.0696",
   "type": "article",
   "cited_by": 2,
-  "openalex": "W4221036855"
+  "openalex": "W4221036855",
+  "date": "2022-03-01"
  },
  {
   "title": "A hidden mechanism of forest loss under climate change: The role of drought in eliminating forest regeneration at the edge of its distribution",
@@ -160,7 +167,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 61,
-  "openalex": "W4200328221"
+  "openalex": "W4200328221",
+  "date": "2021-12-22"
  },
  {
   "title": "Phylogeny and abiotic conditions shape the diel floral emission patterns of desert Brassicaceae species",
@@ -182,7 +190,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 13,
-  "openalex": "W3138014415"
+  "openalex": "W3138014415",
+  "date": "2021-04-25"
  },
  {
   "title": "Direct and indirect effects of fragmentation on seed dispersal traits in a fragmented agricultural landscape",
@@ -203,7 +212,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 25,
-  "openalex": "W3112021984"
+  "openalex": "W3112021984",
+  "date": "2020-12-16"
  },
  {
   "title": "Effect of habitat fragmentation on seed dispersal ability of a wind-dispersed annual in an agroecosystem",
@@ -223,7 +233,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 16,
-  "openalex": "W3081722779"
+  "openalex": "W3081722779",
+  "date": "2020-08-29"
  },
  {
   "title": "The effect of pollen source on seed traits and dispersability in the heterocarpic annual Crepis sancta",
@@ -241,7 +252,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 5,
-  "openalex": "W3114395414"
+  "openalex": "W3114395414",
+  "date": "2020-12-23"
  },
  {
   "title": "Pea Plants Show Risk Sensitivity",
@@ -259,6 +271,7 @@
   "oa_url": "https://www.cell.com/article/S0960982216304596/pdf",
   "type": "article",
   "cited_by": 116,
-  "openalex": "W2466407963"
+  "openalex": "W2466407963",
+  "date": "2016-07-01"
  }
 ]

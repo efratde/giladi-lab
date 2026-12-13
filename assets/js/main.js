@@ -28,7 +28,7 @@ function chrome() {
   nav.innerHTML = `<div class="wrap">
     <a class="brand" href="index.html">${LOGO}<span>Giladi Lab</span></a>
     <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
-    <ul>${NAV.map(([h, t]) => `<li><a href="${h}"${here === h || (here === "person.html" && h === "people.html") ? ' aria-current="page"' : ""}>${t}</a></li>`).join("")}</ul>
+    <ul>${NAV.map(([h, t]) => `<li><a href="${h}"${here === h || (here === "person.html" && h === "people.html") || (here === "join-he.html" && h === "join.html") ? ' aria-current="page"' : ""}>${t}</a></li>`).join("")}</ul>
   </div>`;
   document.body.prepend(nav);
   const ul = $("ul", nav), burger = $(".burger", nav);
@@ -208,7 +208,8 @@ async function funFacts() {
 const pages = {
   async home() {
     seeds($(".hero canvas"));
-    const [people, pubs, pj, news] = await Promise.all([load("people"), load("publications"), load("projects"), load("news")]);
+    const [people, pubs, pj, newsSheet, newsAuto] = await Promise.all([load("people"), load("publications"), load("projects"), load("news"), load("news_auto")]);
+    const news = [...(newsSheet || []), ...(newsAuto || [])].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     const current = (people || []).filter(p => p.status === "current");
     $("#stat-pubs").textContent = pubs ? pubs.length : "—";
     $("#stat-people").textContent = current.length;
@@ -220,7 +221,6 @@ const pages = {
       <h3>${n.link ? `<a href="${esc(n.link)}">${esc(n.title)}</a>` : esc(n.title)}</h3><p>${esc(n.text)}</p></article>`).join("") || `<p class="muted">No news yet.</p>`;
     const isM = memberMatcher(people || []);
     $("#home-pubs").innerHTML = (pubs || []).slice(0, 5).map(w => pubHTML(w, isM, { showYear: true })).join("");
-    renderMap($("#map"), $("#site-list"));
     funFacts();
     reveal();
   },
@@ -232,11 +232,12 @@ const pages = {
     $("#projects").innerHTML = order.map(p => {
       const papers = (pubs || []).filter(w => matchProject(p, w.title));
       return `<article class="project reveal" id="${p.id}">
-        <div class="media"><img src="${p.image}" alt="" loading="lazy">
+        <div class="media"><img src="${p.image}" alt="${esc(p.alt || p.title)}" loading="lazy">
           ${p.gallery ? `<div class="gallery">${p.gallery.map(g => `<img src="${g}" alt="" loading="lazy">`).join("")}</div>` : ""}</div>
         <div><span class="tag ${p.status === "current" ? "" : "past"}">${p.status === "current" ? "Current project" : "Past project"}</span>
           <h2>${esc(p.title)}</h2><p>${esc(p.text)}</p>
           <div class="who">${p.people.map(id => byId[id]).filter(Boolean).map(avatar).join("")}</div>
+          ${p.instagram ? `<p><a class="pill insta" href="${esc(p.instagram)}" target="_blank" rel="noopener">Follow the project on Instagram</a></p>` : ""}
           ${p.collaborators.length ? `<p class="collab"><b>Collaborators:</b> ${p.collaborators.map(c => `${esc(c.name)} (${esc(c.affiliation)})`).join("; ")}</p>` : ""}
           ${papers.length ? `<details class="papers"><summary>${papers.length} related publication${papers.length > 1 ? "s" : ""}</summary><ul>${papers.map(w => `<li>${w.authors[0] ? esc(w.authors[0].split(" ").pop()) + (w.authors.length > 1 ? " et al." : "") : ""} ${w.year}. <a href="${esc(w.url)}" target="_blank" rel="noopener">${w.title}</a></li>`).join("")}</ul></details>` : ""}
         </div></article>`;
@@ -274,6 +275,7 @@ const pages = {
           ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
           ${p.orcid ? `<a href="https://orcid.org/${esc(p.orcid)}" target="_blank" rel="noopener">ORCID</a>` : ""}
           ${p.website ? `<a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a>` : ""}
+          ${projs.filter(x => x.instagram).map(x => `<a href="${esc(x.instagram)}" target="_blank" rel="noopener">Instagram: ${esc(x.title.split(" as ")[0])}</a>`).join("")}
           ${projs.map(x => `<a href="research.html#${x.id}">${esc(x.title)}</a>`).join("")}
         </div>
         <p class="lede">${esc(p.bio || "")}</p>

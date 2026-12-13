@@ -18,7 +18,8 @@
   "oa_url": "https://link.springer.com/content/pdf/10.1007/s11104-026-08556-x.pdf",
   "type": "article",
   "cited_by": 1,
-  "openalex": "W7154860641"
+  "openalex": "W7154860641",
+  "date": "2026-04-18"
  },
  {
   "title": "Context-dependent benefits of forest soil addition on Aleppo pine seedling performance under drought and grass competition",
@@ -40,7 +41,8 @@
   "oa_url": "https://link.springer.com/content/pdf/10.1007/s00572-024-01151-x.pdf",
   "type": "article",
   "cited_by": 6,
-  "openalex": "W4397028608"
+  "openalex": "W4397028608",
+  "date": "2024-05-18"
  },
  {
   "title": "Inter-generational consistency of the ectomycorrhizal fungal community in a mixed pine–cedar post-fire stand",
@@ -61,7 +63,8 @@
   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2022/10/28/2022.10.27.514003.full.pdf",
   "type": "article",
   "cited_by": 6,
-  "openalex": "W4400968070"
+  "openalex": "W4400968070",
+  "date": "2024-07-24"
  },
  {
   "title": "Pine seedlings select a consistent ectomycorrhizal community regardless of water availability and inoculum origin",
@@ -80,7 +83,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 3,
-  "openalex": "W4405689036"
+  "openalex": "W4405689036",
+  "date": "2024-12-23"
  },
  {
   "title": "The effects of ectomycorrhiza on Aleppo pine seedlings' ability to endure drought and inter-plant competition",
@@ -102,7 +106,8 @@
   "oa_url": "https://www.authorea.com/doi/pdf/10.22541/au.168673698.80256335",
   "type": "preprint",
   "cited_by": 0,
-  "openalex": "W4380610104"
+  "openalex": "W4380610104",
+  "date": "2023-06-14"
  },
  {
   "title": "The Effects of Drought and Inter-Specific Plant Competition on the Ectomycorrhizal Interaction between Fungi and Aleppo Pine Seedlings",
@@ -124,6 +129,7 @@
   "oa_url": "https://doi.org/10.2139/ssrn.4374435",
   "type": "preprint",
   "cited_by": 0,
-  "openalex": "W4307515131"
+  "openalex": "W4307515131",
+  "date": "2022-10-26"
  }
 ]

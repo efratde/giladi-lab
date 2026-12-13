@@ -111,6 +111,7 @@ def work_record(w):
         "type": w.get("type") or "",
         "cited_by": w.get("cited_by_count", 0),
         "openalex": w.get("id", "").split("/")[-1],
+        "date": w.get("publication_date") or "",
     }
 
 
@@ -184,6 +185,19 @@ def merge_manual(pubs):
     return pubs
 
 
+def write_auto_news(works, since="2024-01-01"):
+    """Every lab paper published since `since` becomes a news item automatically."""
+    items = []
+    for w in works:
+        d = w.get("date") or ""
+        if d < since or w.get("type") == "preprint":
+            continue
+        items.append({"date": d, "title": "New paper: " + re.sub(r"<[^>]+>", "", w["title"]),
+                      "text": ", ".join(a for a in w["authors"][:3]) + (" et al." if len(w["authors"]) > 3 else "") + f" · {w['venue']}",
+                      "link": w["url"], "auto": True})
+    json.dump(items, open(os.path.join(DATA, "news_auto.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     people = build_people()
     news = build_news()
@@ -201,6 +215,7 @@ def main():
             continue
         if p["id"] == PI_ID:
             works = merge_manual(works)
+            write_auto_news(works)
             json.dump(works, open(os.path.join(DATA, "publications.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         json.dump(works, open(os.path.join(DATA, "people_pubs", f"{p['id']}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"[openalex] {p['name']}: {len(works)} works")

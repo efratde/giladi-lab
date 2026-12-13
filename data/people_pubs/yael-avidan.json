@@ -18,7 +18,8 @@
   "oa_url": "https://doi.org/10.1016/j.gecco.2026.e04215",
   "type": "article",
   "cited_by": 0,
-  "openalex": "W7154489889"
+  "openalex": "W7154489889",
+  "date": "2026-04-15"
  },
  {
   "title": "Rodents and reptiles as bioindicators for assessing coastal dune restoration success following invasive acacia removal",
@@ -39,7 +40,8 @@
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/rec.13891",
   "type": "article",
   "cited_by": 5,
-  "openalex": "W4321497215"
+  "openalex": "W4321497215",
+  "date": "2023-03-05"
  },
  {
   "title": "A non-linear effect of the spatial structure of the soil ectomycorrhizal spore bank on the performance of pine seedlings",
@@ -60,7 +62,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 5,
-  "openalex": "W3131196095"
+  "openalex": "W3131196095",
+  "date": "2021-02-23"
  },
  {
   "title": "High resilience of the mycorrhizal community to prescribed seasonal burnings in eastern Mediterranean woodlands",
@@ -85,7 +88,8 @@
   "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2020/06/12/2020.06.10.141671.full.pdf",
   "type": "article",
   "cited_by": 20,
-  "openalex": "W3123931130"
+  "openalex": "W3123931130",
+  "date": "2021-01-21"
  },
  {
   "title": "Small‐scale spatial variability in the distribution of ectomycorrhizal fungi affects plant performance and fungal diversity",
@@ -108,7 +112,8 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 25,
-  "openalex": "W2742990900"
+  "openalex": "W2742990900",
+  "date": "2017-08-10"
  },
  {
   "title": "Wild boars as spore dispersal agents of ectomycorrhizal fungi: consequences for community composition at different habitat types",
@@ -130,6 +135,7 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 29,
-  "openalex": "W2535889231"
+  "openalex": "W2535889231",
+  "date": "2016-10-26"
  }
 ]

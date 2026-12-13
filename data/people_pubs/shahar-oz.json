@@ -15,7 +15,8 @@
   "oa_url": "https://doi.org/10.2139/ssrn.7589188",
   "type": "preprint",
   "cited_by": 0,
-  "openalex": "W7221181337"
+  "openalex": "W7221181337",
+  "date": "2026-01-01"
  },
  {
   "title": "Innovative ammonia harvesting from wastewater: A controlled closed-loop process at high pH for enhanced nutrient recovery",
@@ -36,6 +37,7 @@
   "oa_url": "",
   "type": "article",
   "cited_by": 12,
-  "openalex": "W4404918675"
+  "openalex": "W4404918675",
+  "date": "2024-12-02"
  }
 ]
