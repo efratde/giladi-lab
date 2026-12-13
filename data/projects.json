@@ -1,0 +1,119 @@
+{
+ "sites": [
+  {"id": "sde-boker", "name": "Sde Boker", "lat": 30.85, "lon": 34.78, "label": "Desert field sites, nethouse and common gardens at the Sde Boker campus"},
+  {"id": "lahav", "name": "Northern Negev (Lahav)", "lat": 31.38, "lon": 34.87, "label": "A fragmented semi-arid agroecosystem: natural patches in a sea of wheat fields"},
+  {"id": "dan", "name": "Dan Metropolis", "lat": 32.07, "lon": 34.80, "label": "Open spaces, floods and plant communities across five cities"}
+ ],
+ "projects": [
+  {
+   "id": "tumbleweeds",
+   "title": "Tumbleweeds: dispersal on the roll",
+   "status": "current",
+   "teaser": "Some plants travel as a whole: they break off, roll with the wind and drop seeds along the way.",
+   "text": "Tumbleweeds are a rare and striking dispersal strategy in which the entire dry plant detaches and is carried by the wind, releasing seeds as it rolls. In this project we combine a field experiment with on-site weather stations to understand how wind conditions and plant traits shape how far and where tumbleweeds move, and what this means for the spatial spread of their seeds.",
+   "image": "assets/img/field-flag.jpg",
+   "people": ["yael-avidan", "efrat-dener", "itamar-giladi"],
+   "sites": ["sde-boker"],
+   "collaborators": [],
+   "match": ["tumbleweed", "secondary dispersal by wind"]
+  },
+  {
+   "id": "transgenerational-plasticity",
+   "title": "Transgenerational plasticity and climate change",
+   "status": "current",
+   "teaser": "Can mothers prepare their seeds for the world to come?",
+   "text": "Plants respond to their environment not only through their own development but also by altering the phenotypes of their offspring. We test whether transgenerational (parental) effects help Mediterranean annual plants adapt to a changing climate, and how they shape offspring traits, including dispersal traits. The project is funded by the German Research Foundation (DFG) and run together with the lab of Johannes Metz at the University of Hildesheim.",
+   "image": "assets/img/nethouse.jpg",
+   "people": ["lior-herol", "efrat-dener", "itamar-giladi"],
+   "sites": ["sde-boker"],
+   "collaborators": [{"name": "Johannes Metz", "affiliation": "University of Hildesheim, Germany"}],
+   "match": ["transgenerational", "maternal effect", "parental effect"]
+  },
+  {
+   "id": "dispersal-variation",
+   "title": "Variation in dispersal traits",
+   "status": "current",
+   "teaser": "Where does variation in seed dispersal live: among populations, plants, or seeds on the same head?",
+   "text": "Much of the variation in dispersal traits of Asteraceae is expressed at fine scales, within individual plants. Is that variation noise, or a mixed dispersal strategy shaped by selection? We quantify the hierarchical structure of intraspecific variation in dispersal traits in heteromorphic (Crepis sancta, Geropogon hybridus) and monomorphic (Tragopogon coelsyriacus) species along a precipitation gradient, test how pollen source and relatedness affect offspring dispersal phenotypes, and use nethouse experiments to ask whether dispersal–dormancy and colonization–competition trade-offs scale up across organizational levels.",
+   "image": "assets/img/pappus-array.jpg",
+   "gallery": ["assets/img/crepis-tagged.jpg", "assets/img/crepis-bee.jpg", "assets/img/nethouse.jpg"],
+   "people": ["efrat-dener", "manuel-garcia-serrano", "itamar-giladi"],
+   "sites": [],
+   "collaborators": [{"name": "Ofer Ovadia", "affiliation": "Ben-Gurion University"}, {"name": "Hagai Shemesh", "affiliation": "Tel-Hai Academic College"}, {"name": "Si-Chong Chen", "affiliation": "Wuhan Botanical Garden, CAS"}],
+   "match": ["variation in dispersal", "dispersal traits along", "pollen source", "heterocarp", "intraspecific variation in seed dispersal", "allometric relationships", "variation in morphological traits", "trait variab"]
+  },
+  {
+   "id": "fragmentation",
+   "title": "Dispersal in fragmented landscapes",
+   "status": "past",
+   "teaser": "Isolated populations host better dispersers: spatial sorting in action.",
+   "text": "We tested how position along an environmental gradient interacts with landscape configuration in shaping seed dispersal in two annual plants, Geropogon hybridus and Crepis sancta. Isolated populations hosted individuals with better dispersal mechanisms, a pattern more consistent with spatial sorting than with selection for reduced dispersal. This inspired a model of how dispersal kernels evolve under dynamic fragmentation, depending on fragmentation level, rate and mutation scenarios.",
+   "image": "assets/img/geropogon-pappus.jpg",
+   "people": ["efrat-dener", "si-chong-chen", "itamar-giladi"],
+   "sites": ["lahav"],
+   "collaborators": [{"name": "Yaron Ziv", "affiliation": "Ben-Gurion University"}, {"name": "Ofer Ovadia", "affiliation": "Ben-Gurion University"}, {"name": "Hagai Shemesh", "affiliation": "Tel-Hai Academic College"}],
+   "match": ["fragment", "species-area", "species–area", "stepping stones", "agroecosystem", "metacommunity", "dispersal and diversity"]
+  },
+  {
+   "id": "desert-plasticity",
+   "title": "Phenotypic plasticity in desert annuals",
+   "status": "current",
+   "teaser": "How does the rose of Jericho read water, salt and neighbours?",
+   "text": "Using factorial experiments with populations from across the species' range, we study how plasticity in the rose of Jericho differs among trait groups and populations in response to water availability, salinity and competition.",
+   "image": "assets/img/seeds.jpg",
+   "people": ["amit-tuvia", "itamar-giladi"],
+   "sites": ["sde-boker"],
+   "collaborators": [{"name": "Merav Seifan", "affiliation": "Ben-Gurion University"}],
+   "match": ["plasticity", "Anastatica", "rose of Jericho"]
+  },
+  {
+   "id": "urban",
+   "title": "Urban open spaces in the Dan Metropolis",
+   "status": "current",
+   "teaser": "Impervious surfaces, floods and the plants that persist in between.",
+   "text": "Urbanization replaces open spaces with impervious surfaces, raising runoff and flood risk and degrading ecosystem services. We map three decades of land-use change across the Dan Metropolis watershed, model its effects on runoff, and survey soil and vegetation in different types of urban open spaces to understand how plant communities assemble in the city.",
+   "image": "assets/img/poppies.jpg",
+   "people": ["efrat-dener", "itamar-giladi"],
+   "sites": ["dan"],
+   "collaborators": [{"name": "Eli Argaman", "affiliation": "Soil Erosion Research Station"}, {"name": "Ilan Stavi", "affiliation": "Dead Sea & Arava Science Center"}],
+   "match": ["urban", "metropol"]
+  },
+  {
+   "id": "biocontrol",
+   "title": "Natural enemies and biological control",
+   "status": "current",
+   "teaser": "Bats, spiders and beetles as allies of desert and Mediterranean farms.",
+   "text": "Natural enemies such as insectivorous bats and predatory arthropods can reduce reliance on pesticides. We test how landscape complexity, spatial context and the enemies' own behaviour affect their value as biological control agents, and whether manipulating their behaviour can enhance the service.",
+   "image": "assets/img/crepis-bee.jpg",
+   "people": ["shahar-oz", "adi-einav", "itamar-giladi"],
+   "sites": [],
+   "collaborators": [{"name": "Carmi Korine", "affiliation": "Ben-Gurion University"}, {"name": "Hila Segre", "affiliation": "Volcani Institute (ARO)"}],
+   "match": ["pest", "bat activity", "predator", "biological control"]
+  },
+  {
+   "id": "harvester-ants",
+   "title": "Harvester ants as ecosystem engineers",
+   "status": "past",
+   "teaser": "Seed predators, seed dispersers and soil movers.",
+   "text": "Harvester ants move immense amounts of seeds, soil and organic matter in arid systems. Together with desert shrubs, they act as ecosystem engineers that shape annual plants above ground and microbial communities below. We also explored how thermal tolerance and worker body size differ among co-occurring harvester ant species, and what this means under a warming climate.",
+   "image": "assets/img/harvester-nest.jpg",
+   "people": ["arielle-farrell", "itamar-giladi"],
+   "sites": ["sde-boker"],
+   "collaborators": [{"name": "Osnat Gillor", "affiliation": "Ben-Gurion University"}, {"name": "Sean O'Donnell", "affiliation": "Drexel University"}],
+   "match": ["harvester", "ecosystem engineer", "desert soil", "shrubs", "messor"]
+  },
+  {
+   "id": "myrmecochory",
+   "title": "Plants and their seed-dispersing ants",
+   "status": "past",
+   "teaser": "Does myrmecochory work the same way in deserts as in temperate forests?",
+   "text": "Myrmecochory, seed dispersal by ants, is well studied in temperate and Australian systems but poorly known in Mediterranean and desert ecosystems, where payoffs for plants and ants are less certain. Working with the rare Sternbergia clusiana along a sharp environmental gradient, we found geographic variation in plant investment in elaiosomes that tracks the behaviour of different ant guilds, and that 'classical' scavenging ants contribute in later dispersal phases.",
+   "image": "assets/img/sternbergia.jpg",
+   "gallery": ["assets/img/seed-depot.jpg"],
+   "people": ["gilad-ben-zvi", "natali-levine", "itamar-giladi"],
+   "sites": [],
+   "collaborators": [{"name": "Merav Seifan", "affiliation": "Ben-Gurion University"}, {"name": "Robert Warren", "affiliation": "SUNY Buffalo State"}],
+   "match": ["ant", "myrmecochor", "elaiosome", "mutualism", "seed fate", "disperser identity"]
+  }
+ ]
+}

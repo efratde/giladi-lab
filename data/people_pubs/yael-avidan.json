@@ -1,0 +1,135 @@
+[
+ {
+  "title": "Dietary insights into ecological integration and impact on vegetation of a reintroduced large herbivore in a hyper-arid ecosystem",
+  "year": 2026,
+  "authors": [
+   "Shrutarshi Paul",
+   "Yael Avidan",
+   "Naama Shahar",
+   "Efrat Dener",
+   "Shirli Bar‐David",
+   "Merav Seifan"
+  ],
+  "venue": "Global Ecology and Conservation",
+  "volume": "68",
+  "pages": "e04215-e04215",
+  "doi": "10.1016/j.gecco.2026.e04215",
+  "url": "https://doi.org/10.1016/j.gecco.2026.e04215",
+  "oa_url": "https://doi.org/10.1016/j.gecco.2026.e04215",
+  "type": "article",
+  "cited_by": 0,
+  "openalex": "W7154489889"
+ },
+ {
+  "title": "Rodents and reptiles as bioindicators for assessing coastal dune restoration success following invasive acacia removal",
+  "year": 2023,
+  "authors": [
+   "Boaz Shacham",
+   "Nitsan Bar‐Shmuel",
+   "Regev Manor",
+   "Yariv Malihi",
+   "Yael Avidan",
+   "Oded Cohen"
+  ],
+  "venue": "Restoration Ecology",
+  "volume": "31",
+  "pages": "e13891",
+  "doi": "10.1111/rec.13891",
+  "url": "https://doi.org/10.1111/rec.13891",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/rec.13891",
+  "type": "article",
+  "cited_by": 5,
+  "openalex": "W4321497215"
+ },
+ {
+  "title": "A non-linear effect of the spatial structure of the soil ectomycorrhizal spore bank on the performance of pine seedlings",
+  "year": 2021,
+  "authors": [
+   "Stav Livne‐Luzon",
+   "Oren Perlson",
+   "Yael Avidan",
+   "Guy Sivan",
+   "Thomas D. Bruns",
+   "Hagai Shemesh"
+  ],
+  "venue": "Mycorrhiza",
+  "volume": "31",
+  "pages": "325-333",
+  "doi": "10.1007/s00572-021-01023-8",
+  "url": "https://doi.org/10.1007/s00572-021-01023-8",
+  "oa_url": "",
+  "type": "article",
+  "cited_by": 5,
+  "openalex": "W3131196095"
+ },
+ {
+  "title": "High resilience of the mycorrhizal community to prescribed seasonal burnings in eastern Mediterranean woodlands",
+  "year": 2021,
+  "authors": [
+   "Stav Livne‐Luzon",
+   "Hagai Shemesh",
+   "Yagil Osem",
+   "Yohay Carmel",
+   "Hen Migael",
+   "Yael Avidan",
+   "Anat Tsafrir",
+   "Sydney I. Glassman",
+   "Thomas D. Bruns",
+   "Ofer Ovadia"
+  ],
+  "venue": "Mycorrhiza",
+  "volume": "31",
+  "pages": "203-216",
+  "doi": "10.1007/s00572-020-01010-5",
+  "url": "https://doi.org/10.1007/s00572-020-01010-5",
+  "oa_url": "https://www.biorxiv.org/content/biorxiv/early/2020/06/12/2020.06.10.141671.full.pdf",
+  "type": "article",
+  "cited_by": 20,
+  "openalex": "W3123931130"
+ },
+ {
+  "title": "Small‐scale spatial variability in the distribution of ectomycorrhizal fungi affects plant performance and fungal diversity",
+  "year": 2017,
+  "authors": [
+   "Stav Livne‐Luzon",
+   "Ofer Ovadia",
+   "Gil Weber",
+   "Yael Avidan",
+   "Hen Migael",
+   "Sydney I. Glassman",
+   "Thomas D. Bruns",
+   "Hagai Shemesh"
+  ],
+  "venue": "Ecology Letters",
+  "volume": "20",
+  "pages": "1192-1202",
+  "doi": "10.1111/ele.12816",
+  "url": "https://doi.org/10.1111/ele.12816",
+  "oa_url": "",
+  "type": "article",
+  "cited_by": 25,
+  "openalex": "W2742990900"
+ },
+ {
+  "title": "Wild boars as spore dispersal agents of ectomycorrhizal fungi: consequences for community composition at different habitat types",
+  "year": 2016,
+  "authors": [
+   "Stav Livne‐Luzon",
+   "Yael Avidan",
+   "Gil Weber",
+   "Hen Migael",
+   "Thomas D. Bruns",
+   "Ofer Ovadia",
+   "Hagai Shemesh"
+  ],
+  "venue": "Mycorrhiza",
+  "volume": "27",
+  "pages": "165-174",
+  "doi": "10.1007/s00572-016-0737-9",
+  "url": "https://doi.org/10.1007/s00572-016-0737-9",
+  "oa_url": "",
+  "type": "article",
+  "cited_by": 29,
+  "openalex": "W2535889231"
+ }
+]
