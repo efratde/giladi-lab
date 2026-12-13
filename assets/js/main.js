@@ -237,7 +237,7 @@ const pages = {
         <div><span class="tag ${p.status === "current" ? "" : "past"}">${p.status === "current" ? "Current project" : "Past project"}</span>
           <h2>${esc(p.title)}</h2><p>${esc(p.text)}</p>
           <div class="who">${p.people.map(id => byId[id]).filter(Boolean).map(avatar).join("")}</div>
-          ${p.instagram ? `<p><a class="pill insta" href="${esc(p.instagram)}" target="_blank" rel="noopener">Follow the project on Instagram</a></p>` : ""}
+          ${p.instagram ? `<p><a class="pill insta" href="${esc(p.instagram)}" target="_blank" rel="noopener">Follow @dust.devil.et.al on Instagram</a></p>` : ""}
           ${p.collaborators.length ? `<p class="collab"><b>Collaborators:</b> ${p.collaborators.map(c => `${esc(c.name)} (${esc(c.affiliation)})`).join("; ")}</p>` : ""}
           ${papers.length ? `<details class="papers"><summary>${papers.length} related publication${papers.length > 1 ? "s" : ""}</summary><ul>${papers.map(w => `<li>${w.authors[0] ? esc(w.authors[0].split(" ").pop()) + (w.authors.length > 1 ? " et al." : "") : ""} ${w.year}. <a href="${esc(w.url)}" target="_blank" rel="noopener">${w.title}</a></li>`).join("")}</ul></details>` : ""}
         </div></article>`;
@@ -275,7 +275,7 @@ const pages = {
           ${p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : ""}
           ${p.orcid ? `<a href="https://orcid.org/${esc(p.orcid)}" target="_blank" rel="noopener">ORCID</a>` : ""}
           ${p.website ? `<a href="${esc(p.website)}" target="_blank" rel="noopener">Website</a>` : ""}
-          ${projs.filter(x => x.instagram).map(x => `<a href="${esc(x.instagram)}" target="_blank" rel="noopener">Instagram: ${esc(x.title.split(" as ")[0])}</a>`).join("")}
+          ${projs.filter(x => x.instagram).map(x => `<a href="${esc(x.instagram)}" target="_blank" rel="noopener">Instagram @dust.devil.et.al</a>`).join("")}
           ${projs.map(x => `<a href="research.html#${x.id}">${esc(x.title)}</a>`).join("")}
         </div>
         <p class="lede">${esc(p.bio || "")}</p>
