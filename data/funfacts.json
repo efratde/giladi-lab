@@ -1,0 +1,90 @@
+[
+ {
+  "fact": "In the desert, harvester ants eat seeds. Scavenging ants, though, eat only the seed's fatty reward, leave the seed intact, and carry it farther, mostly into the shelter of shrubs.",
+  "cite": "Ben-Zvi, Seifan & Giladi 2021, Insects",
+  "doi": "10.3390/insects12020147",
+  "image": "assets/img/seed-depot.jpg"
+ },
+ {
+  "fact": "Scavenging ants clearly prefer seeds with bigger elaiosomes, the fatty treat attached to ant-dispersed seeds. Granivorous ants don't care, and the pattern holds along a steep geographic gradient.",
+  "cite": "Levine et al. 2019, AoB Plants",
+  "doi": "10.1093/aobpla/plz027",
+  "image": "assets/img/seeds.jpg"
+ },
+ {
+  "fact": "At the dry edge of its range, the rare Sternbergia clusiana gets worse seed dispersal. The cause is not the plant itself but the scarcity of the best ant dispersers there.",
+  "cite": "Ben Zvi, Seifan & Giladi 2020, Ecology and Evolution",
+  "doi": "10.1002/ece3.6220",
+  "image": "assets/img/sternbergia.jpg"
+ },
+ {
+  "fact": "Ant-dispersed plants in North American forests take turns: small-seeded species release their seeds earlier in the season, so they don't compete with large seeds for the same ants.",
+  "cite": "Warren, Giladi & Bradford 2014, Journal of Ecology",
+  "doi": "10.1111/1365-2745.12203"
+ },
+ {
+  "fact": "A single ant genus, Aphaenogaster, is the main seed disperser for most of the rich ant-dispersed flora of eastern US forests, a level of specialization rarely seen in temperate mutualisms.",
+  "cite": "Ness, Morin & Giladi 2009, Oikos",
+  "doi": "10.1111/j.1600-0706.2009.17430.x"
+ },
+ {
+  "fact": "Is seed dispersal by ants really a mutualism? After 13 years of removing ant-dispersed plants from a forest floor, the ant colonies there were, if anything, healthier.",
+  "cite": "Warren et al. 2018, Ecological Entomology",
+  "doi": "10.1111/een.12666"
+ },
+ {
+  "fact": "Ants stop dispersing seeds in the wettest forest soils, even where the plant itself would do well, so the plant's helper cannot take it to all the places it could live.",
+  "cite": "Warren, Giladi & Bradford 2010, Journal of Ecology",
+  "doi": "10.1111/j.1365-2745.2010.01694.x"
+ },
+ {
+  "fact": "Some seeds travel twice: first launched by an exploding fruit, then carried off by ants. Across 91 spurge species, the two phases are coordinated rather than traded off against each other.",
+  "cite": "Chen et al. 2019, Functional Ecology",
+  "doi": "10.1111/1365-2435.13353"
+ },
+ {
+  "fact": "In Geropogon, the width and opening angle of a seed's parachute best predict how fast it falls. Slower-falling seeds also emerged better as seedlings (tested on 1,140 seeds from 10 populations).",
+  "cite": "Chen & Giladi 2020, American Journal of Botany",
+  "doi": "10.1002/ajb2.1430",
+  "image": "assets/img/geropogon-pappus.jpg"
+ },
+ {
+  "fact": "Toward wetter sites, variation in the parachute angle of seeds shrinks at every level: among populations, among plants, and even among seeds of the same plant.",
+  "cite": "García, Dener & Giladi 2026, Global Ecology and Conservation",
+  "doi": "10.1016/j.gecco.2026.e04246",
+  "image": "assets/img/pappus-array.jpg"
+ },
+ {
+  "fact": "A single shrub can be both a trap and a barrier for seeds: in a semi-arid landscape, the most seeds and species pile up on its upslope edge, and fewer land beneath its canopy.",
+  "cite": "Giladi, Segoli & Ungar 2013, Journal of Ecology",
+  "doi": "10.1111/1365-2745.12019",
+  "image": "assets/img/field-flag.jpg"
+ },
+ {
+  "fact": "In the Negev highlands, shrubs and ant nests each host their own soil bacterial communities, and the soil itself changes only where the two are combined.",
+  "cite": "Baubin et al. 2021, SOIL",
+  "doi": "10.5194/soil-7-611-2021",
+  "image": "assets/img/harvester-nest.jpg"
+ },
+ {
+  "fact": "Small gaps in windbreak tree lines attract more insect-eating bats, and more feeding buzzes, over crop fields in the hyper-arid Arava desert.",
+  "cite": "Einav et al. 2024, Frontiers in Conservation Science",
+  "doi": "10.3389/fcosc.2024.1491713"
+ },
+ {
+  "fact": "Social and solitary seed-eating ants forage so differently that they leave opposite spatial patterns of surviving seeds behind them.",
+  "cite": "Avgar, Giladi & Nathan 2008, Ecology Letters",
+  "doi": "10.1111/j.1461-0248.2007.01140.x"
+ },
+ {
+  "fact": "When landscapes fragment fast, the evolution of dispersal can lag behind, leaving species stuck for long periods with dispersal strategies that do not fit their new, patchy world.",
+  "cite": "Greenbaum, Dener & Giladi 2022, J. R. Soc. Interface",
+  "doi": "10.1098/rsif.2021.0696",
+  "image": "assets/img/crepis-tagged.jpg"
+ },
+ {
+  "fact": "Before seeds, there were pigeons: in free-flying pigeons, levels of the water-saving hormone vasotocin rose three- to eightfold after flight.",
+  "cite": "Giladi et al. 1997, Journal of Experimental Biology",
+  "doi": "10.1242/jeb.200.24.3203"
+ }
+]

@@ -15,6 +15,7 @@ A GitHub Action (`.github/workflows/update.yml`) runs every Monday and can be ru
 | Post news | Google Sheet, `News` tab |
 | A person's photo | upload to `assets/img/`, put the path in the sheet's `photo` column |
 | Projects, study sites | `data/projects.json` |
+| Fun facts on the home page (with the paper each comes from) | `data/funfacts.json` |
 | Hide a wrongly matched paper | add its title to `data/publications_exclude.txt` |
 | A paper missing from OpenAlex | add it to `data/publications_manual.json` |
 
