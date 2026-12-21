@@ -91,7 +91,7 @@
   "url": "https://doi.org/10.3390/insects12020147",
   "oa_url": "https://www.mdpi.com/2075-4450/12/2/147/pdf?version=1614221550",
   "type": "article",
-  "cited_by": 9,
+  "cited_by": 10,
   "openalex": "W3129038547",
   "date": "2021-02-08"
  },
@@ -253,7 +253,7 @@
   "url": "https://doi.org/10.1002/ajb2.1430",
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ajb2.1430",
   "type": "article",
-  "cited_by": 23,
+  "cited_by": 24,
   "openalex": "W3007797705",
   "date": "2020-02-18"
  },
@@ -268,7 +268,7 @@
    "Itamar Giladi",
    "Birgit Gemeinholzer"
   ],
-  "venue": "Perspectives in Plant Ecology Evolution and Systematics",
+  "venue": "Perspectives in Plant Ecology, Evolution and Systematics",
   "volume": "42",
   "pages": "125486-125486",
   "doi": "10.1016/j.ppees.2019.125486",
@@ -313,7 +313,7 @@
   "url": "https://doi.org/10.1093/aobpla/plz016",
   "oa_url": "https://academic.oup.com/aobpla/article-pdf/11/4/plz016/29006954/plz016.pdf",
   "type": "review",
-  "cited_by": 136,
+  "cited_by": 137,
   "openalex": "W2924788453",
   "date": "2019-03-21"
  },
@@ -413,7 +413,7 @@
   "url": "https://doi.org/10.3390/microorganisms7110564",
   "oa_url": "https://www.mdpi.com/2076-2607/7/11/564/pdf?version=1574253122",
   "type": "article",
-  "cited_by": 7,
+  "cited_by": 8,
   "openalex": "W2987229433",
   "date": "2019-11-14"
  },
@@ -464,7 +464,7 @@
    "Si‐Chong Chen",
    "Itamar Giladi"
   ],
-  "venue": "Perspectives in Plant Ecology Evolution and Systematics",
+  "venue": "Perspectives in Plant Ecology, Evolution and Systematics",
   "volume": "35",
   "pages": "1-7",
   "doi": "10.1016/j.ppees.2018.09.005",
@@ -521,14 +521,14 @@
    "Yaron Ziv",
    "Florian Jeltsch"
   ],
-  "venue": "Perspectives in Plant Ecology Evolution and Systematics",
+  "venue": "Perspectives in Plant Ecology, Evolution and Systematics",
   "volume": "24",
   "pages": "138-146",
   "doi": "10.1016/j.ppees.2017.01.001",
   "url": "https://doi.org/10.1016/j.ppees.2017.01.001",
   "oa_url": "",
   "type": "article",
-  "cited_by": 82,
+  "cited_by": 86,
   "openalex": "W2570601030",
   "date": "2017-01-07"
  },
@@ -550,7 +550,7 @@
   "url": "https://doi.org/10.1016/j.baae.2017.11.001",
   "oa_url": "",
   "type": "article",
-  "cited_by": 21,
+  "cited_by": 22,
   "openalex": "W2768341849",
   "date": "2017-11-16"
  },
@@ -646,7 +646,7 @@
   "url": "https://doi.org/10.1111/jbi.12299",
   "oa_url": "",
   "type": "article",
-  "cited_by": 48,
+  "cited_by": 49,
   "openalex": "W2024034535",
   "date": "2014-03-27"
  },
@@ -681,7 +681,7 @@
   "url": "https://doi.org/10.1111/j.1600-0587.2012.07793.x",
   "oa_url": "",
   "type": "article",
-  "cited_by": 59,
+  "cited_by": 60,
   "openalex": "W2077134801",
   "date": "2013-03-11"
  },
@@ -695,14 +695,14 @@
    "Yaron Ziv",
    "Florian Jeltsch"
   ],
-  "venue": "Perspectives in Plant Ecology Evolution and Systematics",
+  "venue": "Perspectives in Plant Ecology, Evolution and Systematics",
   "volume": "15",
   "pages": "304-318",
   "doi": "10.1016/j.ppees.2013.08.002",
   "url": "https://doi.org/10.1016/j.ppees.2013.08.002",
   "oa_url": "",
   "type": "article",
-  "cited_by": 69,
+  "cited_by": 70,
   "openalex": "W2138310003",
   "date": "2013-10-04"
  },
@@ -722,7 +722,7 @@
   "url": "https://doi.org/10.1016/j.biocon.2013.08.028",
   "oa_url": "",
   "type": "article",
-  "cited_by": 52,
+  "cited_by": 53,
   "openalex": "W2062078303",
   "date": "2013-09-23"
  },
@@ -780,7 +780,7 @@
   "url": "https://doi.org/10.1111/1365-2745.12019",
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12019",
   "type": "article",
-  "cited_by": 73,
+  "cited_by": 74,
   "openalex": "W2091740186",
   "date": "2012-11-26"
  },
@@ -801,7 +801,7 @@
   "url": "https://doi.org/10.1007/s10980-012-9736-1",
   "oa_url": "",
   "type": "article",
-  "cited_by": 59,
+  "cited_by": 60,
   "openalex": "W2048640206",
   "date": "2012-04-04"
  },
@@ -859,7 +859,7 @@
   "url": "https://doi.org/10.1111/j.1654-1103.2011.01309.x",
   "oa_url": "",
   "type": "article",
-  "cited_by": 79,
+  "cited_by": 80,
   "openalex": "W1874016775",
   "date": "2011-06-22"
  },
@@ -916,7 +916,7 @@
   "url": "https://doi.org/10.1186/1471-2180-9-165",
   "oa_url": "https://bmcmicrobiol.biomedcentral.com/counter/pdf/10.1186/1471-2180-9-165",
   "type": "article",
-  "cited_by": 106,
+  "cited_by": 107,
   "openalex": "W2052352352",
   "date": "2009-08-12"
  },
@@ -990,7 +990,7 @@
   "url": "https://doi.org/10.1111/j.0030-1299.2006.14258.x",
   "oa_url": "",
   "type": "article",
-  "cited_by": 342,
+  "cited_by": 343,
   "openalex": "W2123376654",
   "date": "2006-01-23"
  },
