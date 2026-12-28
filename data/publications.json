@@ -74,7 +74,7 @@
   "type": "article",
   "cited_by": 2,
   "openalex": "W4221036855",
-  "date": "2022-03-01"
+  "date": "2022-03-23"
  },
  {
   "title": "Ant Guild Identity Determines Seed Fate at the Post-Removal Seed Dispersal Stages of a Desert Perennial",
@@ -128,7 +128,7 @@
    "Si‐Chong Chen",
    "Itamar Giladi"
   ],
-  "venue": "Agriculture Ecosystems & Environment",
+  "venue": "Agriculture, Ecosystems & Environment",
   "volume": "309",
   "pages": "107273-107273",
   "doi": "10.1016/j.agee.2020.107273",
@@ -149,7 +149,7 @@
    "Fang Chen",
    "Itamar Giladi"
   ],
-  "venue": "Agriculture Ecosystems & Environment",
+  "venue": "Agriculture, Ecosystems & Environment",
   "volume": "304",
   "pages": "107138-107138",
   "doi": "10.1016/j.agee.2020.107138",
@@ -313,7 +313,7 @@
   "url": "https://doi.org/10.1093/aobpla/plz016",
   "oa_url": "https://academic.oup.com/aobpla/article-pdf/11/4/plz016/29006954/plz016.pdf",
   "type": "review",
-  "cited_by": 137,
+  "cited_by": 138,
   "openalex": "W2924788453",
   "date": "2019-03-21"
  },
@@ -625,7 +625,7 @@
   "url": "https://doi.org/10.1111/1365-2745.12215",
   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.12215",
   "type": "article",
-  "cited_by": 72,
+  "cited_by": 73,
   "openalex": "W2103665891",
   "date": "2014-01-15"
  },
@@ -990,7 +990,7 @@
   "url": "https://doi.org/10.1111/j.0030-1299.2006.14258.x",
   "oa_url": "",
   "type": "article",
-  "cited_by": 343,
+  "cited_by": 344,
   "openalex": "W2123376654",
   "date": "2006-01-23"
  },
